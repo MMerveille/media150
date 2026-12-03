@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,45 +6,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Marcky Merveille | Lab 3</title>
+    <title>Marcky Merveille | Personal Journal</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        MARCKY MERVEILLE
-        <br>
-        <small>MY PERSONAL JOURNAL</small>
-    </header>
+    <header class="site-header">
 
-    <nav>
-        <a href="index.html">HOME</a>
-        <a href="reading1.html">READING 1</a>
-        <a href="reading3.html">READING 3</a>
-        <a href="reading4.html">READING 4</a>
-    </nav>
+        <a href="index.html" class="brand">
+            MARCKY <span>MERVEILLE</span>
+        </a>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="reading1.html">READING 1</a>
+            <a href="reading3.html">READING 3</a>
+            <a href="reading4.html">READING 4</a>
+            <a href="things_we_leave_unseen/index.html">INTERACTIVE STORY</a>
+        </nav>
+
+    </header>
 
     <main>
 
-        <p class="intro-label">
-            WELCOME TO MY WEBSITE
-        </p>
+        <section class="hero">
 
-        <h1>Ideas, Images & Perspectives.</h1>
+            <div class="hero-content">
 
-        <p>
-            Welcome to my personal creative journal.
-            This website is a collection of my readings,
-            reflections, and experiences throughout Lab 3.
-            Here, I explore the relationship between art,
-            storytelling, photography, and visual expression.
-        </p>
+                <p class="eyebrow">
+                    PERSONAL JOURNAL · LAB 3 · 2026
+                </p>
 
-        <hr>
+                <h1>
+                    Ideas, Images
+                    <span>& Perspectives.</span>
+                </h1>
 
-        <section>
+                <div class="gold-line"></div>
+
+                <p class="hero-description">
+                    Welcome to my personal creative journal.
+                    A collection of my readings, reflections,
+                    and experiences throughout Lab 3.
+                    Here, I explore the relationship between art,
+                    storytelling, photography, and visual expression.
+                </p>
+
+                <a href="#readings" class="gold-link">
+                    EXPLORE MY WORK <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="portrait-area">
+
+                <div class="portrait-frame">
+
+                    <!-- Replace selfie.jpg with your own portrait -->
+                    <img src="images/selfie.jpg"
+                         alt="Portrait of Marcky Merveille">
+
+                </div>
+
+                <p class="portrait-caption">
+                    MARCKY MERVEILLE
+                    <span>CREATIVE JOURNAL · 2026</span>
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="about-section">
+
+            <p class="eyebrow">01 — THE JOURNAL</p>
 
             <h2>About This Page</h2>
 
@@ -58,36 +96,54 @@
 
         </section>
 
-        <section>
+        <section class="readings-section" id="readings">
 
-            <h2>Reading Reflections</h2>
+            <div class="section-heading">
 
-            <p>
-                A collection of my reflections and responses
-                to different readings and artistic presentations.
-            </p>
+                <div>
+                    <p class="eyebrow">02 — SELECTED WORK</p>
+                    <h2>Reading Reflections</h2>
+                </div>
 
-            <ol class="reading-list">
+                <p class="section-description">
+                    Reflections and responses to readings
+                    and artistic presentations.
+                </p>
 
-                <li>
-                    <a href="reading1.html">
-                        Reading 1 — On Photography
-                    </a>
-                </li>
+            </div>
 
-                <li>
-                    <a href="reading3.html">
-                        Reading 3 — Motherhood in Crisis
-                    </a>
-                </li>
+            <div class="reading-grid">
 
-                <li>
-                    <a href="reading4.html">
-                        Reading 4 — Sara Stern's Presentation
-                    </a>
-                </li>
+                <a href="reading1.html" class="reading-card">
+                    <span class="card-number">01</span>
+                    <h3>On Photography</h3>
+                    <p>Reading 1 · Photography and visual expression</p>
+                    <span class="card-arrow">↗</span>
+                </a>
 
-            </ol>
+                <a href="reading3.html" class="reading-card">
+                    <span class="card-number">02</span>
+                    <h3>Motherhood in Crisis</h3>
+                    <p>Reading 3 · Reflection and analysis</p>
+                    <span class="card-arrow">↗</span>
+                </a>
+
+                <a href="reading4.html" class="reading-card">
+                    <span class="card-number">03</span>
+                    <h3>Sara Stern's Presentation</h3>
+                    <p>Reading 4 · Artistic presentation</p>
+                    <span class="card-arrow">↗</span>
+                </a>
+
+                <a href="things_we_leave_unseen/index.html"
+                   class="reading-card featured-card">
+                    <span class="card-number">04</span>
+                    <h3>The Things We Leave Unseen</h3>
+                    <p>Interactive Story · A visual narrative</p>
+                    <span class="card-arrow">↗</span>
+                </a>
+
+            </div>
 
         </section>
 
@@ -95,17 +151,15 @@
 
     <footer>
 
-        <strong>MARCKY MERVEILLE</strong>
+        <div>
+            <strong>MARCKY MERVEILLE</strong>
+            <p>PERSONAL CREATIVE JOURNAL</p>
+        </div>
 
-        <p>
-            MY PERSONAL JOURNAL
-        </p>
-
-        <p>
-            LAB 3 | 2026
-        </p>
+        <p class="footer-year">LAB 3 | 2026</p>
 
     </footer>
 
 </body>
 </html>
+```
