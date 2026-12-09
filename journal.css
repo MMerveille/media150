@@ -1,12 +1,5 @@
-```css
-/* MARCKY MERVEILLE
-   Personal Creative Journal
-   Ivory / Obsidian / Antique Gold
-*/
 
-* {
-    box-sizing: border-box;
-}
+/* BASIC PAGE STYLING */
 
 :root {
     --ivory: #f3efe5;
@@ -18,38 +11,32 @@
     --white: #fffdf8;
 }
 
-html {
-    scroll-behavior: smooth;
+* {
+    box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    background: var(--ivory);
+    background-color: var(--ivory);
     color: var(--black);
-    font-family: "Helvetica Neue", Arial, sans-serif;
-    line-height: 1.7;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
 }
 
-/* HEADER AND NAVIGATION */
+/* HEADER */
 
 .site-header {
-    min-height: 90px;
-    padding: 20px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-    background: var(--black);
-    border-bottom: 2px solid var(--gold);
+    background-color: var(--black);
+    color: var(--ivory);
+    padding: 25px 8%;
+    border-bottom: 4px solid var(--gold);
 }
 
 .brand {
-    color: var(--ivory);
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 1.15rem;
-    letter-spacing: .12em;
-    text-decoration: none;
-    white-space: nowrap;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 0 0 18px;
+    letter-spacing: 2px;
 }
 
 .brand span {
@@ -59,365 +46,211 @@ body {
 nav {
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-end;
-    gap: 24px;
+    gap: 20px;
 }
 
 nav a {
-    color: #e8e1d3;
-    font-size: .69rem;
-    letter-spacing: .12em;
+    color: var(--ivory);
     text-decoration: none;
-    transition: color .25s ease;
+    font-size: 13px;
+    letter-spacing: 1px;
 }
 
 nav a:hover {
     color: var(--gold-light);
 }
 
-/* MAIN CONTENT */
-
-main {
-    width: min(1180px, 86%);
-    margin: auto;
-}
-
-/* HERO SECTION */
+/* INTRODUCTION */
 
 .hero {
-    min-height: 620px;
-    padding: 95px 0 105px;
-    display: grid;
-    grid-template-columns: 1.2fr .8fr;
+    display: flex;
     align-items: center;
-    gap: 90px;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 65px 8%;
 }
 
 .hero-content {
-    max-width: 650px;
+    flex: 1;
 }
 
 .eyebrow {
-    margin: 0 0 22px;
     color: var(--gold);
-    font-size: .7rem;
-    font-weight: 600;
-    letter-spacing: .2em;
-    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
-h1,
-h2,
-h3 {
-    font-family: Georgia, "Times New Roman", serif;
-    font-weight: normal;
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 15px 0;
 }
 
-h1 {
-    margin: 0;
-    font-size: clamp(3.5rem, 7vw, 6.5rem);
-    line-height: 1.02;
-    letter-spacing: -.055em;
-}
-
-h1 span {
-    display: block;
+.hero h2 span {
     color: var(--gold);
-    font-style: italic;
-}
-
-.gold-line {
-    width: 75px;
-    height: 2px;
-    margin: 35px 0;
-    background: var(--gold);
 }
 
 .hero-description {
-    max-width: 520px;
-    color: #5e5a52;
-    font-size: 1rem;
-    line-height: 1.95;
+    max-width: 550px;
+    color: var(--muted);
+    margin-bottom: 25px;
 }
 
 .gold-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 18px;
-    margin-top: 25px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid var(--gold);
-    color: var(--black);
-    font-size: .72rem;
-    font-weight: 600;
-    letter-spacing: .14em;
+    display: inline-block;
+    background-color: var(--gold);
+    color: var(--white);
+    padding: 11px 18px;
     text-decoration: none;
-    transition: color .2s ease;
-}
-
-.gold-link span {
-    color: var(--gold);
-    font-size: 1.1rem;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
 .gold-link:hover {
-    color: var(--gold);
+    background-color: var(--black);
 }
 
-/* SELF-PORTRAIT */
+/* PORTRAIT */
 
 .portrait-area {
-    width: 100%;
-    max-width: 370px;
-    justify-self: center;
+    flex: 0 0 280px;
+    text-align: center;
 }
 
-.portrait-frame {
-    position: relative;
+.portrait {
     width: 100%;
-    aspect-ratio: 4 / 5;
-    padding: 12px;
-    border: 1px solid var(--gold);
-    background: transparent;
-}
-
-.portrait-frame::before {
-    position: absolute;
-    top: 17px;
-    left: 17px;
-    right: -17px;
-    bottom: -17px;
-    border: 1px solid var(--line);
-    content: "";
-    z-index: -1;
-}
-
-.portrait-frame img {
-    display: block;
-    width: 100%;
-    height: 100%;
+    max-width: 280px;
+    height: 340px;
     object-fit: cover;
-    object-position: center;
-    background: #ded6c7;
+    border: 5px solid var(--white);
+    outline: 2px solid var(--gold);
 }
 
 .portrait-caption {
-    margin-top: 30px;
-    color: var(--black);
-    font-size: .72rem;
-    font-weight: 600;
-    letter-spacing: .16em;
-}
-
-.portrait-caption span {
-    display: block;
-    margin-top: 5px;
     color: var(--muted);
-    font-size: .62rem;
-    font-weight: normal;
-}
-
-/* ABOUT SECTION */
-
-.about-section {
-    padding: 85px 10%;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-}
-
-h2 {
-    margin: 0 0 20px;
-    font-size: clamp(2.2rem, 4vw, 3.5rem);
-    letter-spacing: -.035em;
-}
-
-.about-section > p:last-child {
-    max-width: 750px;
-    color: #5e5a52;
-    line-height: 2;
+    font-size: 12px;
+    letter-spacing: 1px;
 }
 
 /* READING CARDS */
 
 .readings-section {
-    padding: 100px 0 120px;
+    padding: 50px 8% 75px;
+    background-color: var(--white);
+    border-top: 1px solid var(--line);
 }
 
 .section-heading {
-    margin-bottom: 45px;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 40px;
+    margin-bottom: 30px;
 }
 
-.section-description {
-    max-width: 300px;
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin: 5px 0;
+}
+
+.section-heading > p:last-child {
     color: var(--muted);
-    font-size: .9rem;
 }
 
 .reading-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
 }
 
 .reading-card {
+    display: block;
     position: relative;
-    min-height: 230px;
-    padding: 30px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
+    padding: 25px;
+    background-color: var(--ivory);
     border: 1px solid var(--line);
-    background: rgba(255, 253, 248, .65);
     color: var(--black);
     text-decoration: none;
-    transition: transform .25s ease, border-color .25s ease,
-                background .25s ease;
 }
 
 .reading-card:hover {
-    transform: translateY(-5px);
     border-color: var(--gold);
-    background: var(--white);
+    background-color: #eee7d8;
 }
 
 .card-number {
     color: var(--gold);
-    font-size: .7rem;
-    letter-spacing: .15em;
+    font-size: 13px;
+    font-weight: bold;
 }
 
 .reading-card h3 {
-    margin: 35px 0 8px;
-    font-size: 1.8rem;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin: 10px 0;
 }
 
 .reading-card p {
-    margin: 0;
     color: var(--muted);
-    font-size: .82rem;
-}
-
-.card-arrow {
-    position: absolute;
-    right: 28px;
-    bottom: 28px;
-    color: var(--gold);
-    font-size: 1.3rem;
+    font-size: 14px;
 }
 
 .featured-card {
-    background: var(--black);
+    background-color: var(--black);
     color: var(--ivory);
 }
 
 .featured-card p {
-    color: #c4bdaf;
+    color: var(--gold-light);
 }
 
 .featured-card:hover {
-    background: #29271f;
+    background-color: #292820;
 }
 
 /* FOOTER */
 
 footer {
-    min-height: 150px;
-    padding: 35px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 25px;
-    background: var(--black);
+    background-color: var(--black);
     color: var(--ivory);
-    border-top: 2px solid var(--gold);
+    text-align: center;
+    padding: 25px;
+    border-top: 4px solid var(--gold);
 }
 
 footer strong {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 1rem;
-    letter-spacing: .12em;
+    letter-spacing: 2px;
 }
 
 footer p {
-    margin: 5px 0 0;
-    color: #b8b1a4;
-    font-size: .65rem;
-    letter-spacing: .13em;
+    color: var(--gold-light);
+    font-size: 12px;
+    letter-spacing: 1px;
 }
 
-.footer-year {
-    white-space: nowrap;
-}
+/* SMALL SCREENS */
 
-/* RESPONSIVE DESIGN */
-
-@media (max-width: 850px) {
-
-    .site-header {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    nav {
-        justify-content: flex-start;
-        gap: 15px;
-    }
+@media (max-width: 700px) {
 
     .hero {
-        grid-template-columns: 1fr;
-        gap: 65px;
-        padding: 75px 0;
+        flex-direction: column;
+        align-items: flex-start;
     }
 
     .portrait-area {
-        justify-self: start;
-        max-width: 340px;
-    }
-
-    .section-heading {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 10px;
-    }
-}
-
-@media (max-width: 600px) {
-
-    main {
-        width: 88%;
-    }
-
-    nav {
-        gap: 12px;
-    }
-
-    nav a {
-        font-size: .62rem;
-    }
-
-    .hero {
-        padding: 65px 0;
-    }
-
-    h1 {
-        font-size: clamp(3rem, 13vw, 4.5rem);
-    }
-
-    .about-section {
-        padding: 65px 5%;
+        width: 100%;
+        text-align: left;
     }
 
     .reading-grid {
         grid-template-columns: 1fr;
     }
 
-    footer {
-        align-items: flex-start;
-        flex-direction: column;
+    .hero h2 {
+        font-size: 38px;
+    }
+
+    nav {
+        gap: 12px;
     }
 }
-```
